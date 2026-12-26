@@ -16,7 +16,6 @@ load_dotenv()
 
 # Create AI client
 client = OpenAI(
-    base_url=os.getenv("BASE_URL"),
     api_key=os.getenv("API_KEY")
 )
 
