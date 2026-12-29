@@ -5,6 +5,9 @@
 # EXTENSTION STARTS HERE:
 # now put the retrieved content to the llm and ask it to respond
 
+
+# FLOW: Knowledge base -> embedding -> similarity search with question vectors -> retriver -> LLM -> Answer
+
 from pathlib import Path
 from openai import OpenAI
 from dotenv import load_dotenv
