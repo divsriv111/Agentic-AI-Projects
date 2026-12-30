@@ -20,6 +20,7 @@ client = OpenAI(
 print("=" * 40)
 print("      My AI Assistant")
 print("=" * 40)
+
 while True:
 
     user_input = input("\nYou : ")
